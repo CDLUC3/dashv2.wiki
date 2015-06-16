@@ -1,3 +1,3 @@
-Welcome to the dash2 wiki!
+Welcome to the stash (aka dash2) wiki!
 
-Confluence Wiki: https://confluence.ucop.edu/display/DataShare/UC+Dash+Home
+Confluence Wiki: https://confluence.ucop.edu/display/Stash/Stash+Home
